@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-09T17:32:36Z",
+  "window_hours": 48,
+  "categories": [
+    "cs.DS",
+    "cs.LO",
+    "math.CO",
+    "quant-ph",
+    "q-bio.QM",
+    "cond-mat.mtrl-sci"
+  ],
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "max_candidates": 10,
+  "stats": {
+    "fetched": 100,
+    "signal_matched": 47,
+    "extracted": 25,
+    "deduplicated": 0,
+    "staged": 10
+  },
+  "candidates": [
+    {
+      "paper_id": "2612.13287",
+      "title": "Multislope Ski Rental: The Deterministic Ratio Tends to 4, and How Fast",
+      "authors": [
+        "Tylor Meng"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "on the exact value of $v_k$ holds for $3\\le k\\le13$ and fails for every $k\\ge14$, and gives certified lower bounds for $k$ up to $1201$.",
+      "implicit_invariant": "The stated bound, conjecture, algorithm, tight guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13287",
+      "primary_category": "cs.DS",
+      "published": "2026-12-08T14:36:41Z",
+      "signal_score": 1.0,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "algorithm",
+        "tight",
+        "lower bound",
+        "exact",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.207
+    },
+    {
+      "paper_id": "2612.13595",
+      "title": "Experimentally Certifiable Quantum Advantage for Oscillator Model Verification",
+      "authors": [
+        "Malte Schade",
+        "Rolando D. Somma",
+        "Guang Hao Low",
+        "Ryan Babbush",
+        "Scott Keating",
+        "Cyrill Bösch",
+        "Andreas Fichtner"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Third, we show how classically processed experimental responses certify the spectral truncation threshold, yielding an a priori quantum runtime upper bound.",
+      "implicit_invariant": "The claimed quantum bound, algorithm, worst-case, upper bound bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13595",
+      "primary_category": "quant-ph",
+      "published": "2026-12-08T17:56:01Z",
+      "signal_score": 1.0,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "upper bound",
+        "threshold",
+        "hardness"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.27
+    },
+    {
+      "paper_id": "2612.13445",
+      "title": "A Deterministic $O^*(2^{0.432838n})$ Algorithm for Subset Sum with Distinct Subset Sums",
+      "authors": [
+        "Jesus Salas"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "Distinct subset sums give at most one left candidate per exact lookup, so exhausting the filtered lists settles absence within the same bound.",
+      "implicit_invariant": "The stated bound, algorithm, worst-case, exact guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13445",
+      "primary_category": "cs.DS",
+      "published": "2026-12-08T16:12:21Z",
+      "signal_score": 0.76,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "exact"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1717
+    },
+    {
+      "paper_id": "2612.13388",
+      "title": "The Encoding Complexity of Two Dimensional Range Minimum Data Structures",
+      "authors": [
+        "Gerth Stølting Brodal",
+        "Andrej Brodnik",
+        "Pooya Davoodi"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We show that this space lower bound is optimal for all values of $m$ and $n$, $m\\leq n$, by presenting an encoding data structure using $O(mn\\lg m)$ bits.",
+      "implicit_invariant": "The stated bound, worst-case, lower bound, optimal guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13388",
+      "primary_category": "cs.DS",
+      "published": "2026-12-08T15:43:10Z",
+      "signal_score": 0.72,
+      "matched_signals": [
+        "bound",
+        "worst-case",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2578
+    },
+    {
+      "paper_id": "2612.13679",
+      "title": "Dynamic Edge Orientation in Iterated Logarithmic Time",
+      "authors": [
+        "Gabriel Marques Domingues",
+        "David Erman",
+        "Minh Hang Nguyen",
+        "Shay Solomon"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "Since the 1999 work of Brodal and Fagerberg, two longstanding questions have been whether out-degree $O(α)$ can be maintained in $o(\\log n)$ amortized update time even for constant arboricity, ideally in $O(1)$ time, and how closely worst-case guarantees can approach the amortized bounds.",
+      "implicit_invariant": "The stated bound, algorithm, worst-case guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13679",
+      "primary_category": "cs.DS",
+      "published": "2026-12-08T18:55:34Z",
+      "signal_score": 0.68,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3691
+    },
+    {
+      "paper_id": "2612.13484",
+      "title": "Mixing Time of a Random Transpositions Chain on Dyck Paths",
+      "authors": [
+        "Gabriel Najmias",
+        "Prasad Tetali"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "An explicit eigenfunction gives the upper bound, and we conjecture that $\\mathrm{gap}(L_n)=n$ for every $n\\ge2$.",
+      "implicit_invariant": "The claimed bound, conjecture, upper bound theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13484",
+      "primary_category": "math.CO",
+      "published": "2026-12-08T16:43:57Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "upper bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2357
+    },
+    {
+      "paper_id": "2612.13514",
+      "title": "A Unifying LP Framework for Secretaries with Predictions",
+      "authors": [
+        "Eric Balkanski",
+        "Jason Chatzitheodorou",
+        "Vasilis Gkatzelis",
+        "David Yang"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "For the instance-prediction model of Fujii and Yoshida, we improve the robustness of $1$-consistent algorithms from $0.221$ (Karisani et al.) to $0.306$ and provide a near-matching upper bound of $0.307$, improving over the previous upper bound of $1/3+o(1)$ (Choo and Ling).",
+      "implicit_invariant": "The stated bound, algorithm, upper bound, optimal guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13514",
+      "primary_category": "cs.DS",
+      "published": "2026-12-08T17:04:49Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "upper bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3482
+    },
+    {
+      "paper_id": "2612.13231",
+      "title": "Optimal Round Complexity of Quantum Weak Coin Flipping with Logarithmic Space",
+      "authors": [
+        "Xingze Qiu",
+        "Jinfu Gu"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Determining the minimum number of communication rounds $R(ε)$ needed to reach bias at most $ε$ has remained open, with prior upper bounds exponential in $ε^{-1}\\ln(1/ε)$ separated from Miller's universal lower bound exponential in $ε^{-1/2}$.",
+      "implicit_invariant": "The claimed quantum bound, upper bound, lower bound, optimal bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13231",
+      "primary_category": "quant-ph",
+      "published": "2026-12-08T14:10:42Z",
+      "signal_score": 0.6,
+      "matched_signals": [
+        "bound",
+        "upper bound",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3162
+    },
+    {
+      "paper_id": "2612.13133",
+      "title": "Noise Placement and Global Mixing in Open Quantum Systems",
+      "authors": [
+        "Mingi Choe",
+        "Moon-Jin Kang"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Under observability and damping conditions in the inner product associated with a faithful stationary state, we use a resolvent-modified energy to bound the worst-case trace distance to that state.",
+      "implicit_invariant": "The claimed quantum bound, worst-case, upper bound bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13133",
+      "primary_category": "quant-ph",
+      "published": "2026-12-08T13:10:03Z",
+      "signal_score": 0.56,
+      "matched_signals": [
+        "bound",
+        "worst-case",
+        "upper bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2799
+    },
+    {
+      "paper_id": "2612.13174",
+      "title": "Symmetry Reduction for Fractional Biclique Partitions of Kronecker Powers",
+      "authors": [
+        "Lea Herrmann",
+        "Andreas Karrenbauer"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "Our algorithm reproduces the results of previous work by Ghosal and Karrenbauer for Kronecker powers one to five in under 6 minutes instead of multiple weeks and additionally finds upper bounds for the sixth and seventh Kronecker powers of the Domino graph using a machine with 256 GB of RAM as in the previous work.",
+      "implicit_invariant": "The stated bound, algorithm, upper bound guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.13174",
+      "primary_category": "cs.DS",
+      "published": "2026-12-08T13:31:46Z",
+      "signal_score": 0.56,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "upper bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2315
+    }
+  ]
+}
